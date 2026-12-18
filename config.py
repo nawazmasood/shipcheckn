@@ -65,7 +65,7 @@ PSI_TIMEOUT_S = float(os.getenv("PSI_TIMEOUT_S", "100"))
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "auto")  # auto | groq | ollama | none
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 GROQ_URL = os.getenv("GROQ_URL", "https://api.groq.com/openai/v1")
 GROQ_TIMEOUT_S = float(os.getenv("GROQ_TIMEOUT_S", "30"))
 
