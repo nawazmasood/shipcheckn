@@ -1,0 +1,4 @@
+# Optional extras for local use with Ollama (vector search) and development
+-r requirements.txt
+chromadb>=0.5
+pytest>=8.0

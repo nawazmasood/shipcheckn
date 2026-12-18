@@ -1,0 +1,9 @@
+{
+  "name": "shipcheck-tools",
+  "private": true,
+  "description": "Node-side audit tools used by ShipCheck",
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "lighthouse": "^12.0.0"
+  }
+}
