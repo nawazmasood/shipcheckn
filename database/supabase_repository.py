@@ -17,7 +17,12 @@ TIMEOUT = 20
 
 
 def _base() -> str:
-    return config.SUPABASE_URL.rstrip("/")
+    """Project root URL. Tolerates a pasted '/rest/v1' (or '/rest/v1/') suffix and stray whitespace/quotes."""
+    url = config.SUPABASE_URL.strip().strip("\"'").rstrip("/")
+    for suffix in ("/rest/v1", "/storage/v1"):
+        if url.endswith(suffix):
+            url = url[: -len(suffix)].rstrip("/")
+    return url
 
 
 def _headers(extra: Optional[dict] = None) -> dict:
